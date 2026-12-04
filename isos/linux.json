@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-03T01:34:23Z",
+  "last_updated": "2026-12-04T03:52:57Z",
   "distros": [
     {
       "name": "Ubuntu",
@@ -39,6 +39,19 @@
       }
     },
     {
+      "name": "Debian",
+      "version": "13.8.0",
+      "arch": [
+        "x86_64"
+      ],
+      "download_url": "https://cdimage.debian.org/debian-cd/current/amd64/iso-dvd/debian-13.8.0-amd64-DVD-1.iso",
+      "checksum": {
+        "sha256": "971a58f2dc7468bbefda667074d18703f7437e92ac375e5f2047d2fbed1c41a0",
+        "url": "https://cdimage.debian.org/debian-cd/current/amd64/iso-dvd/SHA256SUMS"
+      },
+      "latest": true
+    },
+    {
       "name": "Fedora Workstation",
       "version": "41",
       "arch": [
@@ -53,13 +66,13 @@
     },
     {
       "name": "Arch Linux",
-      "version": "2026.10.01",
+      "version": "2026.12.01",
       "arch": [
         "x86_64"
       ],
-      "download_url": "https://mirror.rackspace.com/archlinux/iso/latest/archlinux-2026.10.01-x86_64.iso",
+      "download_url": "https://mirror.rackspace.com/archlinux/iso/latest/archlinux-2026.12.01-x86_64.iso",
       "checksum": {
-        "sha256": "684ded26c63240ff4a41e8c25ee84ea6da233f557364821f13d12c2b0a9059a5",
+        "sha256": "f8afaefe7db7f33017f6b510526f565867b4482977c68e8b2d3b6471f274f468",
         "url": "https://mirror.rackspace.com/archlinux/iso/latest/sha256sums.txt"
       },
       "latest": true
