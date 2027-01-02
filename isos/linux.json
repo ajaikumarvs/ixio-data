@@ -1,5 +1,5 @@
 {
-  "last_updated": "2027-01-01T10:40:11Z",
+  "last_updated": "2027-01-02T09:52:30Z",
   "distros": [
     {
       "name": "Ubuntu",
@@ -66,13 +66,13 @@
     },
     {
       "name": "Arch Linux",
-      "version": "2026.12.01",
+      "version": "2027.01.01",
       "arch": [
         "x86_64"
       ],
-      "download_url": "https://mirror.rackspace.com/archlinux/iso/latest/archlinux-2026.12.01-x86_64.iso",
+      "download_url": "https://mirror.rackspace.com/archlinux/iso/latest/archlinux-2027.01.01-x86_64.iso",
       "checksum": {
-        "sha256": "f8afaefe7db7f33017f6b510526f565867b4482977c68e8b2d3b6471f274f468",
+        "sha256": "547b948ae235907e03254296f60d44e6f5ffc06ce029b0f902d688c4828d9496",
         "url": "https://mirror.rackspace.com/archlinux/iso/latest/sha256sums.txt"
       },
       "latest": true
